@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.vscode/
+node_modules/
+.next/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env.local
+
+# 167 MB source pickle: over GitHub's 100 MB file limit and not used at runtime.
+# Keep it locally for provenance (see docs/RESEARCH_METHODOLOGY.md); share via Git LFS or a release asset.
+model/*.pkl
+
+# Next.js generated files
+.next/
+out/
+build/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python generated files
+*.py[cod]

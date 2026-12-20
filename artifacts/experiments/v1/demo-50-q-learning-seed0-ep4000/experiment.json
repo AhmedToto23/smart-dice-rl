@@ -1,0 +1,722 @@
+{
+  "algorithm": "q_learning",
+  "board_id": "demo-50",
+  "board_source": "demo",
+  "board": {
+    "size": 50,
+    "snakes": {
+      "15": 6,
+      "26": 11,
+      "33": 20,
+      "42": 24,
+      "48": 31
+    },
+    "ladders": {
+      "4": 17,
+      "9": 28,
+      "21": 35,
+      "30": 44,
+      "37": 46
+    }
+  },
+  "config": {
+    "alpha": 0.1,
+    "gamma": 1.0,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.998,
+    "episodes": 4000,
+    "max_steps": 500,
+    "eval_episodes": 100,
+    "seed": 0,
+    "checkpoint_every": 100,
+    "stable_checkpoints": 3,
+    "benchmark_seeds": 10
+  },
+  "seed": 0,
+  "exploratory": false,
+  "minimum_moves": 4,
+  "training": {
+    "episodes": 4000,
+    "success_rate": 1.0,
+    "truncated_rate": 0.0,
+    "mean_moves": 5.49275,
+    "mean_reward": -5.49275,
+    "optimality_gap": 1.49275,
+    "successful_episodes": 4000,
+    "failed_episodes": 0,
+    "truncated_episodes": 0
+  },
+  "checkpoints": [
+    {
+      "episode": 100,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 11.0,
+      "mean_reward": -11.0,
+      "optimality_gap": 7.0
+    },
+    {
+      "episode": 200,
+      "episodes": 100,
+      "success_rate": 0.0,
+      "truncated_rate": 1.0,
+      "mean_moves": null,
+      "mean_reward": -500.0,
+      "optimality_gap": null
+    },
+    {
+      "episode": 300,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 14.0,
+      "mean_reward": -14.0,
+      "optimality_gap": 10.0
+    },
+    {
+      "episode": 400,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 8.0,
+      "mean_reward": -8.0,
+      "optimality_gap": 4.0
+    },
+    {
+      "episode": 500,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 5.0,
+      "mean_reward": -5.0,
+      "optimality_gap": 1.0
+    },
+    {
+      "episode": 600,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 700,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 800,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 900,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1000,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1100,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1200,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1300,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1400,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1500,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1600,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1700,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1800,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 1900,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2000,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2100,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2200,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2300,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2400,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2500,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2600,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2700,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2800,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 2900,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3000,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3100,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3200,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3300,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3400,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3500,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3600,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3700,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3800,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 3900,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    },
+    {
+      "episode": 4000,
+      "episodes": 100,
+      "success_rate": 1.0,
+      "truncated_rate": 0.0,
+      "mean_moves": 4.0,
+      "mean_reward": -4.0,
+      "optimality_gap": 0.0
+    }
+  ],
+  "evaluation": {
+    "episodes": 100,
+    "success_rate": 1.0,
+    "truncated_rate": 0.0,
+    "mean_moves": 4.0,
+    "mean_reward": -4.0,
+    "optimality_gap": 0.0
+  },
+  "benchmark": {
+    "eval_seeds": [
+      1000003,
+      1000004,
+      1000005,
+      1000006,
+      1000007,
+      1000008,
+      1000009,
+      1000010,
+      1000011,
+      1000012
+    ],
+    "eval_episodes_per_seed": 100,
+    "max_steps": 500,
+    "minimum_moves": 4,
+    "policies": {
+      "agent": {
+        "label": "Trained agent (greedy)",
+        "episodes": 1000,
+        "success_rate": 1.0,
+        "truncated_rate": 0.0,
+        "mean_moves": 4.0,
+        "mean_reward": -4.0,
+        "optimality_gap": 0.0,
+        "per_seed": [
+          {
+            "seed": 1000003,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000004,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000005,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000006,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000007,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000008,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000009,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000010,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000011,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000012,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          }
+        ]
+      },
+      "random": {
+        "label": "Random valid dice",
+        "episodes": 1000,
+        "success_rate": 1.0,
+        "truncated_rate": 0.0,
+        "mean_moves": 16.66,
+        "mean_reward": -16.66,
+        "optimality_gap": 12.66,
+        "per_seed": [
+          {
+            "seed": 1000003,
+            "success_rate": 1.0,
+            "mean_moves": 15.92
+          },
+          {
+            "seed": 1000004,
+            "success_rate": 1.0,
+            "mean_moves": 16.88
+          },
+          {
+            "seed": 1000005,
+            "success_rate": 1.0,
+            "mean_moves": 19.02
+          },
+          {
+            "seed": 1000006,
+            "success_rate": 1.0,
+            "mean_moves": 16.53
+          },
+          {
+            "seed": 1000007,
+            "success_rate": 1.0,
+            "mean_moves": 16.61
+          },
+          {
+            "seed": 1000008,
+            "success_rate": 1.0,
+            "mean_moves": 16.88
+          },
+          {
+            "seed": 1000009,
+            "success_rate": 1.0,
+            "mean_moves": 16.2
+          },
+          {
+            "seed": 1000010,
+            "success_rate": 1.0,
+            "mean_moves": 17.07
+          },
+          {
+            "seed": 1000011,
+            "success_rate": 1.0,
+            "mean_moves": 15.31
+          },
+          {
+            "seed": 1000012,
+            "success_rate": 1.0,
+            "mean_moves": 16.18
+          }
+        ]
+      },
+      "always_roll_6": {
+        "label": "Always roll 6",
+        "episodes": 1000,
+        "success_rate": 1.0,
+        "truncated_rate": 0.0,
+        "mean_moves": 7.0,
+        "mean_reward": -7.0,
+        "optimality_gap": 3.0,
+        "per_seed": [
+          {
+            "seed": 1000003,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000004,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000005,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000006,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000007,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000008,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000009,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000010,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000011,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          },
+          {
+            "seed": 1000012,
+            "success_rate": 1.0,
+            "mean_moves": 7.0
+          }
+        ]
+      },
+      "bfs_oracle": {
+        "label": "BFS oracle (benchmark)",
+        "episodes": 1000,
+        "success_rate": 1.0,
+        "truncated_rate": 0.0,
+        "mean_moves": 4.0,
+        "mean_reward": -4.0,
+        "optimality_gap": 0.0,
+        "per_seed": [
+          {
+            "seed": 1000003,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000004,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000005,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000006,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000007,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000008,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000009,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000010,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000011,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          },
+          {
+            "seed": 1000012,
+            "success_rate": 1.0,
+            "mean_moves": 4.0
+          }
+        ]
+      }
+    },
+    "policy_agreement": 0.8717948717948718
+  },
+  "convergence": {
+    "first_optimal_episode": 600,
+    "checkpoint_spacing": 100,
+    "final_checkpoint_optimal": true,
+    "regressions_after_first_optimal": 0,
+    "stable_from_episode": 600,
+    "stable_checkpoints_required": 3,
+    "verdict": "stable_optimal_play",
+    "note": "Optimal greedy play is judged from square 1 on one evaluation per checkpoint. It does not prove that the Q-table has converged; see policy agreement. First-optimal is only resolved to the checkpoint spacing."
+  },
+  "policy_agreement": 0.8717948717948718,
+  "convergence_episode": 600,
+  "experiment_id": "demo-50-q-learning-seed0-ep4000",
+  "duration_seconds": 0.8566236479999816,
+  "training_seconds": 0.7027015779999601,
+  "schema_version": 1,
+  "kind": "lab_experiment",
+  "historical": false,
+  "created_at": "2026-12-15T22:20:14+00:00",
+  "training_seed": 0,
+  "eval_seeds": [
+    1000003,
+    1000004,
+    1000005,
+    1000006,
+    1000007,
+    1000008,
+    1000009,
+    1000010,
+    1000011,
+    1000012
+  ],
+  "software": {
+    "python": "3.12.3",
+    "numpy": "2.5.5"
+  },
+  "arrays_file": "arrays.npz",
+  "arrays_sha256": "0e1787b8774af0bdec72ae33179f12bcc0a73245d02b0793aff96e85f542d85e"
+}

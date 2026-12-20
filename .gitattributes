@@ -1,0 +1,7 @@
+# Normalise line endings of text files (the first commit is still to be made).
+* text=auto
+# Keep exported bytes identical on every OS, so manifest hashes stay valid.
+data/** -text
+*.pkl binary
+*.npz binary
+*.gz binary

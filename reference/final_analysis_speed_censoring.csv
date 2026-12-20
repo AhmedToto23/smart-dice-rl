@@ -1,0 +1,28 @@
+n,algorithm,alpha,runs,never_optimal,optimal_at_first_checkpoint
+30,Expected SARSA,0.1,50,0,0
+30,Expected SARSA,0.3,50,0,9
+30,Expected SARSA,0.5,50,0,35
+30,Q-Learning,0.1,50,0,3
+30,Q-Learning,0.3,50,0,3
+30,Q-Learning,0.5,50,0,23
+30,SARSA,0.1,50,0,2
+30,SARSA,0.3,50,0,7
+30,SARSA,0.5,50,0,24
+50,Expected SARSA,0.1,50,0,7
+50,Expected SARSA,0.3,50,0,47
+50,Expected SARSA,0.5,50,0,50
+50,Q-Learning,0.1,50,0,7
+50,Q-Learning,0.3,50,0,47
+50,Q-Learning,0.5,50,0,50
+50,SARSA,0.1,50,0,7
+50,SARSA,0.3,50,0,37
+50,SARSA,0.5,50,0,42
+100,Expected SARSA,0.1,50,0,12
+100,Expected SARSA,0.3,50,0,40
+100,Expected SARSA,0.5,50,0,50
+100,Q-Learning,0.1,50,0,16
+100,Q-Learning,0.3,50,0,40
+100,Q-Learning,0.5,50,0,50
+100,SARSA,0.1,50,0,12
+100,SARSA,0.3,50,0,34
+100,SARSA,0.5,50,1,32
